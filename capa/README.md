@@ -24,8 +24,6 @@ This curriculum is the result of a community-driven effort, with contributions f
 
 ### Contributors
 
-
-
 - Christian Hernandez
 - Harriet Lawrence
 - Ishita Sequeira
