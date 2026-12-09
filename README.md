@@ -1,6 +1,6 @@
 # Curriculum
 
-Open Source Curriculum for CNCF Certification Courses
+Exam curricula for CNCF certifications. Each one outlines the domains, weightings and competencies an exam covers. For training to prepare for an exam, see the Linux Foundation and CNCF training partners.
 
 This is the latest version of the curriculum for the following CNCF exams:
 
