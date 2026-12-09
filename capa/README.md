@@ -10,13 +10,12 @@ More information about the exam can be found on the [Linux Foundation Training w
 
 ## Domains & Weighting
 
-| Domain                       | Weight |
-|------------------------------|--------|
-| Argo Project Fundamentals    | 20% |
-| Argo Workflows               | 20% |
-| Argo CD                      | 20% |
-| Argo Rollouts                | 20% |
-| Argo Events                  | 20% |
+| Domain         | Weight |
+|----------------|--------|
+| Argo Workflows | 36%    |
+| Argo CD        | 34%    |
+| Argo Rollouts  | 18%    |
+| Argo Events    | 12%    |
 
 ## Contributions
 

@@ -10,13 +10,12 @@ More information about the exam can be found on the [Linux Foundation Training w
 
 ## Domains & Weighting
 
-| Domain                        | Weight |
-|-------------------------------|--------|
-| OpenTelemetry Fundamentals    | 20% |
-| Instrumentation & SDKs        | 20% |
-| Metrics                       | 20% |
-| Traces                        | 20% |
-| Logs & Exporters              | 20% |
+| Domain                                            | Weight |
+|---------------------------------------------------|--------|
+| Fundamentals of Observability                     | 18%    |
+| The OpenTelemetry API and SDK                     | 46%    |
+| The OpenTelemetry Collector                       | 26%    |
+| Maintaining and Debugging Observability Pipelines | 10%    |
 
 ## Contributions
 

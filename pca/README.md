@@ -10,14 +10,13 @@ More information about the exam can be found on the [Linux Foundation Training w
 
 ## Domains & Weighting
 
-| Domain                 | Weight |
-|------------------------|--------|
-| Fundamentals & Concepts | 20% |
-| Prometheus Architecture | 20% |
-| PromQL                 | 30% |
-| Instrumentation        | 10% |
-| Alerting & Recording Rules | 10% |
-| Ecosystem & Integrations | 10% |
+| Domain                        | Weight |
+|-------------------------------|--------|
+| Observability Concepts        | 18%    |
+| Prometheus Fundamentals       | 20%    |
+| PromQL                        | 28%    |
+| Instrumentation and Exporters | 16%    |
+| Alerting & Dashboarding       | 18%    |
 
 ## Contributions
 

@@ -10,14 +10,14 @@ More information about the exam can be found on the [Linux Foundation Training w
 
 ## Domains & Weighting
 
-| Domain                             | Weight |
-|------------------------------------|--------|
-| Cloud Native Fundamentals          | 16% |
-| Kubernetes Security Fundamentals   | 20% |
-| Container Security Fundamentals    | 20% |
-| Secure Software Supply Chain       | 16% |
-| Monitoring, Logging and Runtime Security | 12% |
-| General Security Knowledge         | 16% |
+| Domain                                | Weight |
+|---------------------------------------|--------|
+| Overview of Cloud Native Security     | 14%    |
+| Kubernetes Cluster Component Security | 22%    |
+| Kubernetes Security Fundamentals      | 22%    |
+| Kubernetes Threat Model               | 16%    |
+| Platform Security                     | 16%    |
+| Compliance and Security Frameworks    | 10%    |
 
 ## Contributions
 
