@@ -1,4 +1,4 @@
-# Certified Cilium Associate (CCA) Curriculum
+# Cilium Certified Associate (CCA) Curriculum
 
 ## Exam Description
 
@@ -6,7 +6,7 @@ The **CCA** certification is designed to validate a candidate’s knowledge of C
 It demonstrates proficiency in the fundamentals of eBPF-based networking, Cilium architecture and components, Kubernetes networking with Cilium, observability tooling, and enforcing security policies with Cilium.
 
 The certification is intended for Kubernetes administrators, cloud engineers, platform engineers, and other IT professionals who want to validate their skills in modern cloud native networking and security powered by Cilium.  
-More information about the exam can be found on the [Linux Foundation Training website](https://training.linuxfoundation.org/certification/certified-cilium-associate-cca/).
+More information about the exam can be found on the [Linux Foundation Training website](https://training.linuxfoundation.org/certification/cilium-certified-associate-cca/).
 
 ## Domains & Weighting
 

@@ -6,7 +6,7 @@ The **PCA** certification is designed to ensure that candidates understand the f
 It demonstrates knowledge of Prometheus architecture, data model, query language (PromQL), metrics collection, alerting, and integration within cloud native environments.
 
 The certification is intended for site reliability engineers, DevOps engineers, developers, and IT professionals who want to validate their skills in using Prometheus for monitoring and observability.  
-More information about the exam can be found on the [Linux Foundation Training website](https://training.linuxfoundation.org/certification/prometheus-certified-associate-pca/).
+More information about the exam can be found on the [Linux Foundation Training website](https://training.linuxfoundation.org/certification/prometheus-certified-associate/).
 
 ## Domains & Weighting
 
