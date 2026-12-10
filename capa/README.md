@@ -17,6 +17,38 @@ More information about the exam can be found on the [Linux Foundation Training w
 | Argo Rollouts  | 18%    |
 | Argo Events    | 12%    |
 
+## Competencies
+
+The competencies below are taken from the current curriculum PDF.
+
+### Argo Workflows (36%)
+
+- Understand Argo Workflow Fundamentals
+- Generating and Consuming Artifacts
+- Understand Argo Workflow Templates
+- Understand the Argo Workflow Spec
+- Work with DAG (Directed-Acyclic Graphs)
+- Run Data Processing Jobs with Argo Workflows
+
+### Argo CD (34%)
+
+- Understand Argo CD Fundamentals
+- Synchronize Applications Using Argo CD
+- Use Argo CD Application
+- Configure Argo CD with Helm and Kustomize
+- Identify Common Reconciliation Patterns
+
+### Argo Rollouts (18%)
+
+- Understand Argo Rollouts Fundamentals
+- Use Common Progressive Rollout Strategies
+- Describe Analysis Template and AnalysisRun
+
+### Argo Events (12%)
+
+- Understand Argo Events Fundamentals
+- Understand Argo Event Components and Architecture
+
 ## Contributions
 
 This curriculum is the result of a community-driven effort, with contributions from subject matter experts across the cloud native ecosystem.
