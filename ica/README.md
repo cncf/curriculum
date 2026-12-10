@@ -10,13 +10,12 @@ More information about the exam can be found on the [Linux Foundation Training w
 
 ## Domains & Weighting
 
-| Domain                  | Weight |
-|-------------------------|--------|
-| Istio Fundamentals      | 25% |
-| Traffic Management      | 20% |
-| Security                | 20% |
-| Observability           | 20% |
-| Advanced Istio Features | 15% |
+| Domain                                    | Weight |
+|-------------------------------------------|--------|
+| Installation, Upgrades, and Configuration | 20%    |
+| Traffic Management                        | 35%    |
+| Securing Workloads                        | 25%    |
+| Troubleshooting                           | 20%    |
 
 ## Contributions
 

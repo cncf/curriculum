@@ -10,12 +10,13 @@ More information about the exam can be found on the [Linux Foundation Training w
 
 ## Domains & Weighting
 
-| Domain                       | Weight |
-|------------------------------|--------|
-| GitOps Fundamentals          | 25% |
-| GitOps Principles & Practices | 25% |
-| GitOps Tooling & Implementation | 25% |
-| GitOps Security & Observability | 25% |
+| Domain             | Weight |
+|--------------------|--------|
+| GitOps Terminology | 20%    |
+| GitOps Principles  | 30%    |
+| Related Practices  | 16%    |
+| GitOps Patterns    | 20%    |
+| Tooling            | 14%    |
 
 ## Contributions
 

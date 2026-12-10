@@ -10,13 +10,16 @@ More information about the exam can be found on the [Linux Foundation Training w
 
 ## Domains & Weighting
 
-| Domain                          | Weight |
-|---------------------------------|--------|
-| Cilium Fundamentals             | 20% |
-| Cilium Architecture & Components | 20% |
-| Kubernetes Networking with Cilium | 20% |
-| Observability with Cilium        | 20% |
-| Securing Workloads with Cilium   | 20% |
+| Domain                         | Weight |
+|--------------------------------|--------|
+| Architecture                   | 20%    |
+| Network Policy                 | 18%    |
+| Service Mesh                   | 16%    |
+| Network Observability          | 10%    |
+| Installation and Configuration | 10%    |
+| Cluster Mesh                   | 10%    |
+| eBPF                           | 10%    |
+| BGP and External Networking    | 6%     |
 
 ## Contributions
 
