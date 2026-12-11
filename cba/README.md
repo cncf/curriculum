@@ -17,6 +17,41 @@ More information about the exam can be found on the [Linux Foundation Training w
 | Backstage Catalog              | 22% |
 | Customizing Backstage          | 32% |
 
+## Competencies
+
+The competencies below are taken from the current curriculum PDF.
+
+### Backstage Development Workflow (24%)
+
+- Build and run Backstage projects locally
+- Understand local development workflows
+- Compile a Backstage project with TypeScript
+- Download and install dependencies for a Backstage project with NPM/Yarn
+- Use Docker to build a container image of a Backstage project
+
+### Backstage Infrastructure (22%)
+
+- Understand the Backstage framework
+- Configure Backstage
+- Deploy Backstage to production
+- Understand Backstage client-server architecture
+
+### Backstage Catalog (22%)
+
+- Understand how/why to use Backstage Catalog
+- Populate Backstage Catalog
+- Using annotations
+- Working with manually registered entity locations
+- Troubleshooting entity ingestion
+- Working with automated ingestion
+
+### Customizing Backstage (32%)
+
+- Understand frontend versus backend plugins
+- Customizing Backstage plugins
+- Make changes to React code in Backstage App
+- Using Material UI components
+
 ## Contributions
 
 This curriculum is the result of a community-driven effort, with contributions from subject matter experts across the cloud native ecosystem.

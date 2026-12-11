@@ -22,6 +22,55 @@ More information about the exam can be found on the [Linux Foundation Training w
 | IDPs & Developer Experience                 | 8%     |
 | Measuring Your Platform                     | 8%     |
 
+## Competencies
+
+The competencies below are taken from the current curriculum PDF.
+
+### Platform Engineering Core Fundamentals (36%)
+
+- Declarative Resource Management
+- DevOps Practices in Platform Engineering
+- Application Environments and Infrastructure Concepts
+- Platform Architecture and Capabilities
+- Platform Engineering Goals, Objectives, and Approaches
+- Continuous Integration Fundamentals
+- Continuous Delivery and GitOps
+
+### Platform Observability, Security & Conformance (20%)
+
+- Observability Fundamentals: Traces, Metrics, Logs, and Events
+- Secure Service Communication
+- Policy Engines for Platform Governance
+- Kubernetes Security Essentials
+- Security in CI/CD Pipelines
+
+### Continuous Delivery & Platform Engineering (16%)
+
+- Continuous Integration Pipelines Overview
+- Incident Response in Platform Engineering
+- CI/CD Relationship Fundamentals
+- GitOps Basics and Workflows
+- GitOps for Application Environments
+
+### Platform APIs & Provisioning Infrastructure (12%)
+
+- Kubernetes Reconciliation Loop
+- APIs for Self-Service Platforms (CRDs)
+- Infrastructure Provisioning with Kubernetes
+- Kubernetes Operator Pattern for Integration
+
+### IDPs & Developer Experience (8%)
+
+- Simplified Access to Platform Capabilities
+- API-Driven Service Catalogs
+- Developer Portals for Platform Adoption
+- AI/ML in Platform Automation
+
+### Measuring Your Platform (8%)
+
+- Platform Efficiency and Team Productivity
+- DORA Metrics for Platform Initiatives
+
 ## Contributions
 
 This curriculum is the result of a community-driven effort, with contributions from subject matter experts across the cloud native ecosystem.
