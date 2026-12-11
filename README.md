@@ -21,7 +21,7 @@ This is the latest version of the curriculum for the following CNCF exams:
 * [OpenTelemetry Certified Associate (OTCA)](OTCA_Curriculum.pdf)
 * [Prometheus Certified Associate (PCA)](PCA_Curriculum.pdf)
 
-If you see any errors with the document, please open an [issue](https://github.com/cncf/curriculum/issues/new) here. The document major and minor version (e.g., the 1 and 8 in 1.8.0) match the version of Kubernetes. The patch version (e.g., the 0 in 1.8.0) represents any iterations in the documentation for that version of Kubernetes. [Old versions](https://github.com/cncf/curriculum/tree/master/old-versions) remain available.
+If you see any errors with the document, please open an [issue](https://github.com/cncf/curriculum/issues/new) here. The document major and minor version (e.g., the 1 and 8 in 1.8.0) match the version of Kubernetes. The patch version (e.g., the 0 in 1.8.0) represents any iterations in the documentation for that version of Kubernetes. [Old versions](https://github.com/cncf/curriculum/tree/main/old-versions) remain available.
 
 The current curriculum for each exam is always `<EXAM>_Curriculum.pdf`, so links to it keep working when a new version is published. The previous version then moves to `old-versions/` as `<EXAM>_Curriculum_v<version>.pdf`, or as `<EXAM>_Curriculum_<YYYY-MM-DD>.pdf` for exams without a version number, using the date it was first added to this repository.
 
