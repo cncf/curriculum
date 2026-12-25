@@ -50,7 +50,6 @@ The competencies below are taken from the current curriculum PDF.
 To help you prepare for the certification, we recommend these materials and courses:
 
 * https://training.linuxfoundation.org/training/kubernetes-and-cloud-native-essentials-lfs250/
-* https://www.edx.org/course/introduction-to-cloud-infrastructure-technologies
 * https://www.edx.org/course/introduction-to-kubernetes
 * https://www.edx.org/course/introduction-to-kubernetes-on-edge-with-k3s
 * https://www.edx.org/course/introduction-to-linux
